@@ -72,3 +72,6 @@ Add new standing rules here, newest last, with the date and a few words of conte
 
 - 2026-12-08: Created this file so vita updates respect Quin's manual edits and preferences.
 - 2026-12-08: Dashes are fine for page ranges in citations.
+- 2026-12-08: In BibTeX entries, `url` is the paper's "Publisher's Version" link when it has one; otherwise
+  it is the paper's page on this site (`layouts/_partials/functions/bibtex.html`). Keep the link label exactly
+  "Publisher's Version" on new papers so this works.

@@ -20,5 +20,8 @@
   {{- end -}}
 {{- end -}}
 {{- with $p.Params.doi }}{{ $fields = $fields | append (printf "  doi = {%s}" .) }}{{ end -}}
-{{- $fields = $fields | append (printf "  url = {%s}" $p.Permalink) -}}
+{{- /* url: the "Publisher's Version" link when there is one (owner preference, Dec 2026), else this page. */ -}}
+{{- $url := $p.Permalink -}}
+{{- range $p.Params.links }}{{ if and (eq .name "Publisher's Version") .url }}{{ $url = .url }}{{ end }}{{ end -}}
+{{- $fields = $fields | append (printf "  url = {%s}" $url) -}}
 {{- return printf "@%s{%s,\n%s\n}" $type $key (delimit $fields ",\n") -}}
