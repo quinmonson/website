@@ -1,7 +1,7 @@
 # Website Principles and Architecture (for future AI-assisted maintenance)
 
 Built from the GaryKing.org/mysite prompt (https://gking.harvard.edu/mysite/files/ACADEMIC_SITE_PROMPT.md).
-The owner's information form is the source of truth. The design follows the site the owner picked as a model, Matthew Fails's
+The owner's information form and C.V. are the sources of truth; the owner's standing rules are in `SITE_PREFERENCES.md`, which wins over this file. The design follows the site the owner picked as a model, Matthew Fails's
 (https://matthewfails.github.io/matthewfails-site/), whose source this site was adapted from: uppercase letter-spaced Raleway headings,
 slate accent, hairline paper posts with an Abstract toggle. It sits on the prompt's warm earth-tone palette
 with BYU royal blue (#0062b8) as a thin-rule accent and deep navy (#1d3f66) buttons.
@@ -17,20 +17,24 @@ Most rendering is project-owned; Blox supplies the Tailwind pipeline, colour-the
 - `layouts/baseof.html`: shell with skip link, header, main, footer, and search modal.
 - `layouts/_partials/site_head.html`: replaces Blox's head. It adds a custom favicon, self-hosted fonts, OG tags, `scholarly_meta.html`, and `mysite_meta.html`, and drops Blox's generator tag and icon.
 - `components/headers/navbar.html`: brand = owner's name linking home; links on the right; search is an icon only (labelled in the mobile menu); hamburger on the right on mobile.
-- `landing/list.html`: hero with a 4:5 portrait photo (rounded corners) on the left and text on the right (stacked ≤ 640px). The homepage IS the bio page (owner request, Sept 2026): bio paragraphs from `content/_index.md`, plus buttons for Writings & Research Areas, Contact, C.V., Google Scholar, Dataverse, and LinkedIn. There is no separate Bio page (`/bio/` redirects home via `data/redirects.yaml`) and no research-area list on the homepage; research areas are a filter on Writings.
-- `publication/list.html`: the Research page (labelled "Writings" until Sept 2026; URL unchanged). All items are server-rendered with `data-tab`/`data-year`/`data-types`/`data-areas`; one vanilla-JS IIFE handles tabs, search, area, type, year, sort, BibTeX export, and hash state (`#tab&area=…&q=…&years=…&types=…&sort=…`). Conference presentations are intentionally NOT on the site (owner request, Sept 2026); talk layouts remain unused for future use.
-- `_partials/work_single.html`: detail page for publications, talks, and software. It never shows the publication_type label or repeats the title in the citation line.
+- `landing/list.html`: the homepage. A hero with a 4:5 portrait photo (rounded corners) on the left and the short intro from `content/_index.md` on the right (stacked on phones), with buttons for Bio & C.V., Research, Media, Contact, the C.V. PDF, and Google Scholar. Below it, a Research Areas grid: each area shows its picks from `data/featured_publications.yaml`, or else its three newest journal articles, books, and chapters.
+- Bio & C.V. is its own page, `content/bio/index.md`, built from the C.V.
+- `publication/list.html`: the Research page. All items are server rendered with `data-tab`/`data-year`/`data-types`/`data-areas`; one vanilla JS IIFE handles tabs, search, area, type, year, sort, BibTeX export, and hash state (`#tab&area=…&q=…&years=…&types=…&sort=…`).
+- `talk/list.html`: the Presentations page, conference papers from `content/talk/` grouped by year, newest first.
+- `content/media/index.md`: the Media page (op-eds, blog posts, public talks), plain Markdown.
+- `_partials/work_single.html`: detail page for publications and talks. It never shows the publication_type label or repeats the title in the citation line.
 - `_partials/related_finder.html`: See Also, computed at build time (explicit related_* → reverse `related_paper` → response-paper pinning → book editions → see_also → dataverse_url/inline Dataverse URL → area siblings (+3) → title tokens (+2), shared co-authors excluding owner (+1, with last-name fuzzy match), shared tags (+2); threshold 4, or 2 when fewer than 3 explicit picks; cap 8; title dedupe).
-- `authors/list.html`: People page (names only), split into Faculty Co-authors and Student Co-authors (from `student_authors`). The student section has an intro from `student_intro` in `content/authors/_index.md`, and names in `exclude:` are hidden. Links come from `data/coauthors.json`. The `author` taxonomy is disabled (`disableKinds: [taxonomy, term]`).
+- Unused template leftovers, kept for possible future use: `software/` layouts, `_partials/people_list.html`, `data/coauthors.json`, and `data/writings_legacy_map.json` (empty). There is no People page. The `author` taxonomy is disabled (`disableKinds: [taxonomy, term]`).
 - `content/_content.gotmpl` generates short-URL redirect pages from `data/redirects.yaml`.
 - Tab assignment: `data/writings_legacy_map.json` first, then `publication_types`.
 
 ## Content decisions
-- Legacy site (Google Sites) had no per-paper URLs, so slugs are new, short, and kebab-case. Never rename them.
-- Metadata comes from the legacy Research & CV page and the Dec 2025 C.V., cross-checked with Crossref. Abstracts come from Crossref/OpenAlex (EIS from the PDF). Datasets come from Harvard Dataverse.
+- Content was parsed from the Oct 7 2026 C.V. (publications, presentations, positions, media). See `SITE_PREFERENCES.md` for how later C.V. updates are handled.
+- Slugs are short, lowercase, and hyphenated. Never rename them: the folder name is the web address.
+- Research areas on each item were assigned from titles; the owner may correct them.
 - Discrepancies are flagged with `<!-- FLAG FOR OWNER -->` comments, never silently fixed in visible text.
-- The legacy site's "* = undergraduate student" convention is preserved via `student_authors`.
-- PDFs formerly on Dropbox are now in `static/files/`.
+- Student co-authors can be marked with `student_authors` (shown with a *).
+- The C.V. PDF is `static/files/monson-cv.pdf`; `/cv/` redirects to it via `data/redirects.yaml`.
 - No publisher cover images were added (optional `featured.jpg` per paper).
 
 ## Rules
