@@ -60,7 +60,7 @@ edit the old one instead of leaving both.
 - Research areas: `public-opinion`, `campaigns-elections`, `survey-methods`, `religion-politics`
   (defined in `hugo-site/data/research_areas.json`).
 - Talk `event:` lines read as a phrase that follows "presented at", e.g. "the 2024 annual meeting of the ...".
-- Media items: one bullet each, newest first, under "Op-eds and Blog Posts" or "Public Talks and Workshops",
+- Media items: one bullet each, newest first, under "In the News", "Op-eds and Blog Posts", or "Public Talks and Workshops",
   with co-authors in parentheses at the end.
 - Button and section labels live in `hugo-site/i18n/en.yaml`, not in templates.
 - Footer credit is off (`params.mysite.credit: false`); the invisible marker stays on (`discovery: true`).
@@ -80,3 +80,9 @@ Add new standing rules here, newest last, with the date and a few words of conte
   replacing the research area summary. Order: Forthcoming first, then by year, newest first (2026, 2025, ...).
   Set in `hugo-site/layouts/landing/list.html`; the count can be changed with `params.home_recent.count`.
 - 2026-12-08: Dashes are fine for year ranges. Match the vita PDF: dash where it uses a dash, "to" where it uses "to".
+- 2026-12-08: Press coverage goes in an "In the News" section at the top of the Media page, newest first.
+  Include stories where Quin is quoted or interviewed, or his own analysis or report is the subject.
+  Leave out other people named Quinn Monson, library and bookstore listings, profile scraper sites, syndicated
+  duplicates (Yahoo, AOL, KSL copies of Deseret News stories), academic citations, op-eds by others that
+  quote him, and stories that only quote his co-authors. A weekly Google Alerts review proposes items; nothing is
+  added without Quin's OK.

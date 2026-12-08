@@ -1,8 +1,35 @@
 ---
 title: "Media"
-subtitle: "Op-eds, blog posts, and public talks"
+subtitle: "Press coverage, op-eds, blog posts, and public talks"
 ---
-<!-- FLAG FOR OWNER: this page was built from the "Invited Presentations, Op-eds, and Other Public Research Activity" section of the C.V. Add press coverage, interviews, podcasts, or video links here as they come up. -->
+<!-- FLAG FOR OWNER: this page was built from the "Invited Presentations, Op-eds, and Other Public Research Activity" section of the C.V. Press coverage in "In the News" comes from reviewing Google Alerts with Quin's approval (Dec 2026). Exact day unknown for the Vox and NOTUS items. -->
+
+## In the News
+
+- "[Is Mormon Utah Turning Blue?](https://religionnews.com/2026/12/02/is-mormon-utah-turning-blue/)" *Religion News Service*, December 2, 2026.
+- "[Did Latter-day Saints in Utah Shift Left? What the Latest Polls Tell Us](https://www.deseret.com/politics/2026/11/23/latter-day-saint-republicans-crossed-over-to-vote-democratic-in-utah-but-are-not-leaving-the-gop/)." *Deseret News*, November 23, 2026.
+- "[Democrats' Tantalizing Dream of a Blue Utah](https://www.vox.com/politics/511625/utah-election-blue-democrat-battleground-mormon-lds-mike-lee-tsunami-latter-day)." *Vox*, November 2026.
+- "[Democrats Got More Votes in Utah Congressional Races than the GOP, Despite Winning Only 1 Seat](https://www.sltrib.com/news/politics/2026/11/21/democrats-got-more-votes-utah/)." *Salt Lake Tribune*, November 21, 2026.
+- "[First Blexas. Could Blutah Be Next?](https://www.newsweek.com/first-blexas-could-blutah-be-next-12746511)" *Newsweek*, November 21, 2026.
+- "[Analyzing Utah's Blue Wave: Many Republicans Didn't Turn Out; Others Crossed Over to Vote Blue](https://utahnewsdispatch.com/2026/11/20/analyzing-utah-blue-wave-republican-turnout-crossover-voting/)." *Utah News Dispatch*, November 20, 2026.
+- "[Latter-day Saint Split Shapes Arizona Governor Race](https://www.deseret.com/politics/2026/10/20/arizona-governor-race-between-katie-hobbs-john-giles-and-andy-biggs-highlights-latter-day-saint-political-identity/)." *Deseret News*, October 20, 2026.
+- "[Utah Voters Across Faiths Embrace Dallin H. Oaks' Call for Political Compromise, Poll Finds](https://www.deseret.com/politics/2026/09/25/new-poll-finds-utah-voters-of-different-religious-affiliation-all-agree-with-latter-day-saint-president-talk-on-constitution-and-compromise/)." *Deseret News*, September 25, 2026.
+- "[How the LDS Church's Opposition Could Impact Idaho's Prop 1 Abortion Vote](https://www.sltrib.com/religion/2026/09/19/idaho-prop-1-how-lds-opposition/)." *Salt Lake Tribune*, September 19, 2026.
+- "[Ex-Mormons Have Gotten More Republican over the Last Decade](https://www.kuer.org/race-religion-social-justice/2026-05-29/ex-mormons-have-gotten-more-republican-over-the-last-decade)." *KUER*, May 29, 2026.
+- "[How a Utah House Race Became a 'Proxy War' for 2028](https://www.notus.org/2026-election/utah-house-race-mcadams-proxy-war-2028)." *NOTUS*, April 2026.
+- "[Can a Utah State Lawmaker Unseat a Top Republican in Congress?](https://www.ksl.com/article/51483523/can-a-utah-state-lawmaker-unseat-a-top-republican-in-congress)" *KSL.com*, April 15, 2026.
+- "[Are Utahns Shifting Political Alliances?](https://www.deseret.com/opinion/2026/04/08/are-utahns-shifting-political-alliances/)" *Deseret News*, April 8, 2026.
+- "[Is the Republican Party Losing Ground with Latter-day Saints?](https://www.deseret.com/politics/2026/04/01/new-poll-shows-latter-day-saints-leaving-republican-party-affiliation-as-rest-of-nation-trends-away-from-the-democratic-party/)" *Deseret News*, April 1, 2026.
+- "[Mormon Land Podcast: How Much Sway Do Top LDS Leaders Hold over Members' Views?](https://www.sltrib.com/religion/2025/11/19/mormon-land-podcast-how-much-sway/)" *Salt Lake Tribune*, November 19, 2025.
+- "[Americans Don't Know What to Call People from Utah](https://www.ksl.com/article/51358168/americans-dont-know-what-to-call-people-from-utah)." *KSL.com*, August 9, 2025.
+- "[Utah's Members of Congress in Tough Spot amid Drama over Trump's 'Big Beautiful Bill'](https://www.ksl.com/article/news/utah/utah-members-of-congress-in-tough-spot-amid-drama-over-trumps-big-beautiful-bill-musk/51585959)." *KSL TV*, June 6, 2025.
+- "[How Much Money Does Sundance Generate for Utah?](https://www.sltrib.com/news/2025/03/28/how-much-money-does-sundance/)" *Salt Lake Tribune*, March 28, 2025.
+- "[What Is the Correct Way to Spell the Word Utahn?](https://www.deseret.com/utah/2025/03/05/utahn-bill-passes-legislature/)" *Deseret News*, March 5, 2025.
+- "[Utahn or Utahan? A Proposed Bill Aims to Settle the Debate](https://www.ksl.com/article/51253676/utahn-or-utahan-a-proposed-bill-aims-to-settle-the-debate-)." *KSL.com*, February 17, 2025.
+- "[Hey Everyone, It's Utahn. Knock It Off with 'Utahan' Already, Says Sen. McCay](https://www.kuer.org/politics-government/2025-02-12/hey-everyone-its-utahn-knock-it-off-with-utahan-already-says-sen-mccay)." *KUER*, February 12, 2025.
+- "[The Most Popular Bills in the Utah Legislature This Session](https://www.deseret.com/opinion/2025/02/12/utah-legislature-most-popular-bills/)." *Deseret News*, February 12, 2025.
+- "[Genesis of a Debacle: A Little-Noticed Law Opened the Door to Political Gamesmanship on Utah Ballots](https://utahnewsdispatch.com/2025/02/03/genesis-of-a-debacle-a-little-noticed-law-opened-the-door-to-political-gamesmanship-on-utah-ballots/)." *Utah News Dispatch*, February 3, 2025.
+- "[Why People Leave the LDS Church, and Why They Stay](https://www.sltrib.com/religion/2025/01/03/why-people-leave-lds-church-why/)." *Salt Lake Tribune*, January 3, 2025.
 
 ## Op-eds and Blog Posts
 
