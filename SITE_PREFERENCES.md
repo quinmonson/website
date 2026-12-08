@@ -14,7 +14,8 @@ edit the old one instead of leaving both.
 
 - Avoid dashes (em dashes, en dashes, and hyphens used as dashes) in site copy unless absolutely necessary.
   Rewrite with commas, periods, colons, parentheses, or "and".
-- Date ranges are written with "to", not a dash: "2014 to 2017", "2022 to present".
+- Year ranges follow the vita: a dash where the vita PDF uses one (e.g. awards "2022–2023"), and "to" where it
+  uses "to" (e.g. positions "2014 to 2017", "2022 to present").
 - Page ranges in citations use a dash (e.g. "45–67"). Quin confirmed this is fine (2026-12-08).
 - Citations use "J. Quin Monson" (`params.owner.name`). The display name everywhere else is "Quin Monson".
 - No process commentary on visible pages (nothing like "this page was generated from...").
@@ -78,3 +79,4 @@ Add new standing rules here, newest last, with the date and a few words of conte
 - 2026-12-08: The homepage lists the 10 most recent publications (not working papers or papers under review),
   replacing the research area summary. Order: Forthcoming first, then by year, newest first (2026, 2025, ...).
   Set in `hugo-site/layouts/landing/list.html`; the count can be changed with `params.home_recent.count`.
+- 2026-12-08: Dashes are fine for year ranges. Match the vita PDF: dash where it uses a dash, "to" where it uses "to".
