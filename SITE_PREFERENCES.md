@@ -89,3 +89,5 @@ Add new standing rules here, newest last, with the date and a few words of conte
   duplicates (Yahoo, AOL, KSL copies of Deseret News stories), academic citations, op-eds by others that
   quote him, and stories that only quote his co-authors. A weekly Google Alerts review proposes items; nothing is
   added without Quin's OK.
+- 2026-12-08: Replies, comments, and other short pieces that are not full articles stay off the homepage list
+  (e.g. "Reply to Mitterer"). Mark them with `home_exclude: true` in the paper's front matter; they stay on the Research page.

@@ -32,6 +32,7 @@
 {{- /* Only articles, books, and chapters that are in print or forthcoming (owner preference): no reports or working papers. */ -}}
 {{- $pubs := where $all "Params.publication_types" "intersect" (slice "journal_article" "book" "edited_book" "book_chapter") -}}
 {{- $pubs = $pubs | complement (where $pubs "Params.status" "Under review") -}}
+{{- $pubs = $pubs | complement (where $pubs "Params.home_exclude" true) -}}
 {{- /* Forthcoming items first (owner preference), then newest by date. */ -}}
 {{- $fc := where $pubs "Params.status" "Forthcoming" -}}
 {{- $pubs = $fc.ByDate.Reverse | append ($pubs | complement $fc).ByDate.Reverse -}}
