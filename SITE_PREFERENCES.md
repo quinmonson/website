@@ -80,7 +80,9 @@ Add new standing rules here, newest last, with the date and a few words of conte
   replacing the research area summary. Order: Forthcoming first, then by year, newest first (2026, 2025, ...).
   Set in `hugo-site/layouts/landing/list.html`; the count can be changed with `params.home_recent.count`.
 - 2026-12-08: Dashes are fine for year ranges. Match the vita PDF: dash where it uses a dash, "to" where it uses "to".
-- 2026-12-08: Press coverage goes in an "In the News" section at the top of the Media page, newest first.
+- 2026-12-08: Press coverage lives in `hugo-site/data/news.yaml` (one entry per story: title, url, outlet, date,
+  optional date_display). The Media page's "In the News" section shows the newest 10; the full list, grouped by
+  year, is at /news/ (not in the menu). Add stories to the data file only.
   Include stories where Quin is quoted or interviewed, or his own analysis or report is the subject.
   Leave out other people named Quinn Monson, library and bookstore listings, profile scraper sites, syndicated
   duplicates (Yahoo, AOL, KSL copies of Deseret News stories), academic citations, op-eds by others that
