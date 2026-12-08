@@ -2,10 +2,10 @@
 
 Academic website for J. Quin Monson (Professor of Political Science, Brigham Young University).
 Built from the GaryKing.org/mysite prompt and the owner's information form, using the structure of the
-Matthew Fails site the owner chose as a design model. Read `WEBSITE_PRINCIPLES.md` and `UPDATING.md` before changing anything.
+Matthew Fails site the owner chose as a design model. **Read `SITE_PREFERENCES.md` first and follow it**: it holds the owner's standing rules and the workflow for updating the site from a new vita, and it wins over the other docs. Then read `WEBSITE_PRINCIPLES.md` and `UPDATING.md` before changing anything. When the owner states a lasting preference, add it to `SITE_PREFERENCES.md` in the same commit.
 
 ## Workflow
-1. `git pull` first; the owner may edit on github.com.
+1. `git pull` first; the owner may edit on github.com. Read `SITE_PREFERENCES.md`.
 2. Make the change in `hugo-site/`.
 3. Build and preview locally, check the affected pages, and show the owner.
 4. Commit and push only after the owner approves.
