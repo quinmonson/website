@@ -15,7 +15,7 @@ edit the old one instead of leaving both.
 - Avoid dashes (em dashes, en dashes, and hyphens used as dashes) in site copy unless absolutely necessary.
   Rewrite with commas, periods, colons, parentheses, or "and".
 - Date ranges are written with "to", not a dash: "2014 to 2017", "2022 to present".
-- Page ranges in citations may keep the en dash (e.g. "45–67"); that is standard citation form, not prose.
+- Page ranges in citations use a dash (e.g. "45–67"). Quin confirmed this is fine (2026-12-08).
 - Citations use "J. Quin Monson" (`params.owner.name`). The display name everywhere else is "Quin Monson".
 - No process commentary on visible pages (nothing like "this page was generated from...").
   Notes for Quin go in hidden `<!-- FLAG FOR OWNER: ... -->` comments.
@@ -71,3 +71,4 @@ edit the old one instead of leaving both.
 Add new standing rules here, newest last, with the date and a few words of context.
 
 - 2026-12-08: Created this file so vita updates respect Quin's manual edits and preferences.
+- 2026-12-08: Dashes are fine for page ranges in citations.
