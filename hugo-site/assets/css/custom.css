@@ -336,3 +336,7 @@ body.search-open { overflow: hidden; }
 .media-list { list-style: none; padding: 0; margin: 0 0 1.5rem; }
 .media-list li { padding: .6rem 0; border-bottom: 1px solid var(--color-border); }
 .prose > h2:first-child { border-top: 0; padding-top: 0; }
+
+/* Homepage recent publications */
+.recent-pubs { border-top: 1px solid var(--color-border); padding-top: 2rem; padding-bottom: 3rem; }
+.recent-pubs h2 { font-size: 1.35rem; margin: 0 0 1.25rem; }
