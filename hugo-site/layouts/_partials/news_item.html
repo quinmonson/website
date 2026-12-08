@@ -1,0 +1,3 @@
+{{- $t := .title -}}
+{{- $end := cond (or (strings.HasSuffix $t "?") (strings.HasSuffix $t "!")) "" "." -}}
+<li>&ldquo;<a href="{{ .url }}">{{ $t }}</a>{{ $end }}&rdquo; <em>{{ .outlet }}</em>, {{ with .date_display }}{{ . }}{{ else }}{{ (time.AsTime .date).Format "January 2, 2006" }}{{ end }}.</li>

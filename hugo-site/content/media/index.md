@@ -1,8 +1,14 @@
 ---
 title: "Media"
-subtitle: "Op-eds, blog posts, and public talks"
+subtitle: "Press coverage, op-eds, blog posts, and public talks"
 ---
-<!-- FLAG FOR OWNER: this page was built from the "Invited Presentations, Op-eds, and Other Public Research Activity" section of the C.V. Add press coverage, interviews, podcasts, or video links here as they come up. -->
+<!-- FLAG FOR OWNER: this page was built from the "Invited Presentations, Op-eds, and Other Public Research Activity" section of the C.V. Press coverage in "In the News" comes from reviewing Google Alerts with Quin's approval (Dec 2026). Exact day unknown for the Vox and NOTUS items. -->
+
+## In the News
+
+{{< news limit="10" >}}
+
+<p><a href="{{< staticrel "news/" >}}">All press coverage &rarr;</a></p>
 
 ## Op-eds and Blog Posts
 

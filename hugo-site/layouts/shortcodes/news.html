@@ -1,0 +1,22 @@
+{{- /* Press list from data/news.yaml. limit="N" shows the newest N; no limit groups everything by year. */ -}}
+{{- $items := sort site.Data.news "date" "desc" -}}
+{{- $limit := .Get "limit" -}}
+{{- if $limit -}}
+<ul>
+{{- range first (int $limit) $items }}
+{{ partial "news_item.html" . }}
+{{- end }}
+</ul>
+{{- else -}}
+{{- $years := slice -}}
+{{- range $items -}}{{- $y := substr .date 0 4 -}}{{- if not (in $years $y) -}}{{- $years = $years | append $y -}}{{- end -}}{{- end -}}
+{{- range $years -}}
+{{- $y := . }}
+<h2 id="news-{{ $y }}">{{ $y }}</h2>
+<ul>
+{{- range $items -}}{{- if eq (substr .date 0 4) $y }}
+{{ partial "news_item.html" . }}
+{{- end -}}{{- end }}
+</ul>
+{{- end -}}
+{{- end -}}
