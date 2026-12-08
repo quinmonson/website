@@ -1,0 +1,73 @@
+# Site Preferences: Quin Monson's Website
+
+This file holds Quin's standing rules for the website. Claude (or anyone else) must read it before making
+any change, and follow it. When a rule here disagrees with `WEBSITE_PRINCIPLES.md`, `UPDATING.md`, or a habit
+inherited from the template, this file wins.
+
+It lives at the repository root, outside `hugo-site/`, so Hugo never publishes it.
+
+**Keeping it current:** whenever Quin asks for an edit that reflects a lasting preference (not a one-time fix),
+add it to "Quin's preferences" below in the same commit, with the date. If a new rule replaces an old one,
+edit the old one instead of leaving both.
+
+## Writing style
+
+- Avoid dashes (em dashes, en dashes, and hyphens used as dashes) in site copy unless absolutely necessary.
+  Rewrite with commas, periods, colons, parentheses, or "and".
+- Date ranges are written with "to", not a dash: "2014 to 2017", "2022 to present".
+- Page ranges in citations may keep the en dash (e.g. "45–67"); that is standard citation form, not prose.
+- Citations use "J. Quin Monson" (`params.owner.name`). The display name everywhere else is "Quin Monson".
+- No process commentary on visible pages (nothing like "this page was generated from...").
+  Notes for Quin go in hidden `<!-- FLAG FOR OWNER: ... -->` comments.
+
+## Source of truth
+
+- **The vita is the source of truth** for publications, presentations, positions, grants, and media items.
+  The current one is "Quin Monson vita Oct 7 2026.docx".
+- **Exception: Quin's manual edits.** If Quin changed something on the site by hand (wording, links, which items
+  appear, research areas, abstracts, the bio text), a new vita must not undo it. When the vita and the site
+  disagree on something Quin edited, keep the site version and ask Quin.
+- Information that is on the site but not in the vita (abstracts, DOIs, PDF links, Dataverse links,
+  research areas, media links Quin added) is kept, never deleted because the vita lacks it.
+
+## Workflow for a new vita
+
+1. `git pull` and read this file, `CLAUDE.md`, and `UPDATING.md`.
+2. Extract the new vita's text. Check `git log` for files Quin edited by hand since the last vita update,
+   so those edits are protected.
+3. Compare the new vita to the current site, section by section:
+   - Bio & C.V. page (`content/bio/index.md`): positions, education, honors, grants.
+   - Research (`content/publication/`): new items, items that moved from forthcoming or under review to published,
+     changed citation details (volume, issue, pages, DOI).
+   - Presentations (`content/talk/`): new conference papers.
+   - Media (`content/media/index.md`): new op-eds, blog posts, and public talks.
+4. Write a short change list for Quin: what will be added, changed, or removed, and anything ambiguous.
+   Removals and anything that overrides an earlier manual edit need Quin's explicit OK.
+5. Make the changes on a branch, following the existing file patterns (see Conventions). Never rename an
+   existing publication or talk folder: the folder name is the web address.
+6. Replace `hugo-site/static/files/monson-cv.pdf` with the new vita PDF if Quin supplies one.
+7. Build and preview locally (steps in `CLAUDE.md`), check the affected pages, and show Quin.
+8. Push to `main` only after Quin approves. Every push to `main` goes live in about two minutes.
+9. Note the new vita's date in the "Source of truth" section above.
+
+## Conventions (inferred from the site as built, Nov 2026)
+
+- Pages: Home, Bio & C.V., Research, Presentations, Media, Contact. No People, Teaching, Software, or Data pages
+  unless Quin asks for them.
+- One folder per paper in `content/publication/<short-slug>/index.md`; one per talk in `content/talk/<short-slug>/index.md`.
+  Slugs are short, lowercase, and hyphenated. Copy an existing item as a template.
+- Research areas: `public-opinion`, `campaigns-elections`, `survey-methods`, `religion-politics`
+  (defined in `hugo-site/data/research_areas.json`).
+- Talk `event:` lines read as a phrase that follows "presented at", e.g. "the 2024 annual meeting of the ...".
+- Media items: one bullet each, newest first, under "Op-eds and Blog Posts" or "Public Talks and Workshops",
+  with co-authors in parentheses at the end.
+- Button and section labels live in `hugo-site/i18n/en.yaml`, not in templates.
+- Footer credit is off (`params.mysite.credit: false`); the invisible marker stays on (`discovery: true`).
+- The phone number from the vita is not shown on the Contact page (left off pending Quin's OK).
+- Discrepancies between sources are flagged with a hidden `FLAG FOR OWNER` comment, never silently fixed.
+
+## Quin's preferences
+
+Add new standing rules here, newest last, with the date and a few words of context.
+
+- 2026-12-08: Created this file so vita updates respect Quin's manual edits and preferences.
