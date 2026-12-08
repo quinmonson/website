@@ -29,7 +29,9 @@
 {{- /* Recent publications: published work (not working papers), newest first. */ -}}
 {{- $hr := site.Params.home_recent | default dict -}}
 {{- $all := where site.RegularPages "Section" "publication" -}}
-{{- $pubs := $all | complement (where $all "Params.publication_types" "intersect" (slice "working_paper")) -}}
+{{- /* Only articles, books, and chapters that are in print or forthcoming (owner preference): no reports or working papers. */ -}}
+{{- $pubs := where $all "Params.publication_types" "intersect" (slice "journal_article" "book" "edited_book" "book_chapter") -}}
+{{- $pubs = $pubs | complement (where $pubs "Params.status" "Under review") -}}
 {{- /* Forthcoming items first (owner preference), then newest by date. */ -}}
 {{- $fc := where $pubs "Params.status" "Forthcoming" -}}
 {{- $pubs = $fc.ByDate.Reverse | append ($pubs | complement $fc).ByDate.Reverse -}}
