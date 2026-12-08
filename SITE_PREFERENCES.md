@@ -72,3 +72,6 @@ Add new standing rules here, newest last, with the date and a few words of conte
 
 - 2026-12-08: Created this file so vita updates respect Quin's manual edits and preferences.
 - 2026-12-08: Dashes are fine for page ranges in citations.
+- 2026-12-08: The homepage lists the 10 most recent publications (not working papers or papers under review),
+  replacing the research area summary. Order: Forthcoming first, then by year, newest first (2026, 2025, ...).
+  Set in `hugo-site/layouts/landing/list.html`; the count can be changed with `params.home_recent.count`.
