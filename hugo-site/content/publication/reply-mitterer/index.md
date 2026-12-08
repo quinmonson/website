@@ -8,5 +8,6 @@ doi: "10.1073/pnas.2210695119"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1073/pnas.2210695119"
+home_exclude: true   # not a full article (reply); kept off the homepage list
 research_areas: ["survey-methods"]
 ---
