@@ -31,8 +31,8 @@ Quin Monson is Professor of Political Science at Brigham Young University, a Sen
 
 ## Selected Awards and Honors
 
-- Mary Lou Fulton Civic Engagement Award, BYU College of Family, Home, and Social Sciences, 2024 to 2025
-- Outstanding Scholarship Award, BYU Department of Political Science, 2022 to 2023
-- Mollie and Karl Butler Young Scholar in Western Studies, Charles Redd Center for Western Studies, 2012 to 2015
+- Mary Lou Fulton Civic Engagement Award, BYU College of Family, Home, and Social Sciences, 2024–2025
+- Outstanding Scholarship Award, BYU Department of Political Science, 2022–2023
+- Mollie and Karl Butler Young Scholar in Western Studies, Charles Redd Center for Western Studies, 2012–2015
 - Best Paper Award, Political Science Education Section, American Political Science Association, 2012
 - Best Paper on Religion and Politics, American Political Science Association, 2005
