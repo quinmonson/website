@@ -30,7 +30,9 @@
 {{- $hr := site.Params.home_recent | default dict -}}
 {{- $all := where site.RegularPages "Section" "publication" -}}
 {{- $pubs := $all | complement (where $all "Params.publication_types" "intersect" (slice "working_paper")) -}}
-{{- $pubs = $pubs.ByDate.Reverse -}}
+{{- /* Forthcoming items first (owner preference), then newest by date. */ -}}
+{{- $fc := where $pubs "Params.status" "Forthcoming" -}}
+{{- $pubs = $fc.ByDate.Reverse | append ($pubs | complement $fc).ByDate.Reverse -}}
 {{- with $hr.since }}{{ $pubs = where $pubs "Date.Year" "ge" . }}{{ else }}{{ $pubs = first ($hr.count | default 10) $pubs }}{{ end -}}
 <section id="recent" class="recent-pubs container-wide" aria-labelledby="recent-head">
   <h2 id="recent-head">Recent Publications</h2>
