@@ -26,27 +26,21 @@
   </div>
 </section>
 
-{{- /* Research areas: each area lists its featured items (data/featured_publications.yaml), else its newest publications. */ -}}
-{{- $pubs := where (where site.RegularPages "Section" "publication") "Params.publication_types" "intersect" (slice "journal_article" "book" "book_chapter") -}}
-<section id="research-areas" class="research-areas container-wide" aria-labelledby="ra-head">
-  <h2 id="ra-head">Research Areas</h2>
-  <div class="ra-grid">
-  {{- range site.Data.research_areas.groups }}{{ range .areas }}
-    {{- $slug := .slug -}}
-    {{- $items := slice -}}
-    {{- with index (site.Data.featured_publications | default dict) $slug }}{{ range . }}{{ with site.GetPage (printf "/publication/%s" .) }}{{ $items = $items | append . }}{{ end }}{{ end }}{{ end -}}
-    {{- if not $items }}{{ $items = first 3 (where $pubs "Params.research_areas" "intersect" (slice $slug)).ByDate.Reverse }}{{ end -}}
-    <div class="ra-card">
-      <h3><a href="{{ "publication/" | relURL }}#all&area={{ $slug }}">{{ .title }}</a></h3>
-      {{ with .blurb }}<p class="ra-blurb">{{ . }}</p>{{ end }}
-      <ul>
-        {{- range first 3 $items }}
-        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="ra-year">({{ with .Params.status }}{{ . }}{{ else }}{{ .Date.Year }}{{ end }})</span></li>
-        {{- end }}
-      </ul>
-      <p class="ra-more"><a href="{{ "publication/" | relURL }}#all&area={{ $slug }}">All work in this area</a></p>
-    </div>
-  {{- end }}{{ end }}
+{{- /* Recent publications: published work (not working papers), newest first. */ -}}
+{{- $hr := site.Params.home_recent | default dict -}}
+{{- $all := where site.RegularPages "Section" "publication" -}}
+{{- $pubs := $all | complement (where $all "Params.publication_types" "intersect" (slice "working_paper")) -}}
+{{- /* Forthcoming items first (owner preference), then newest by date. */ -}}
+{{- $fc := where $pubs "Params.status" "Forthcoming" -}}
+{{- $pubs = $fc.ByDate.Reverse | append ($pubs | complement $fc).ByDate.Reverse -}}
+{{- with $hr.since }}{{ $pubs = where $pubs "Date.Year" "ge" . }}{{ else }}{{ $pubs = first ($hr.count | default 10) $pubs }}{{ end -}}
+<section id="recent" class="recent-pubs container-wide" aria-labelledby="recent-head">
+  <h2 id="recent-head">Recent Publications</h2>
+  <div class="pub-list">
+    {{- range $pubs }}
+    <article class="pub-list-item"><span class="view-citation">{{ partial "citation_line.html" (dict "page" . "link" true) }}</span></article>
+    {{- end }}
   </div>
+  <p class="ra-more"><a href="{{ "publication/" | relURL }}">All research</a></p>
 </section>
 {{ end }}

@@ -75,3 +75,6 @@ Add new standing rules here, newest last, with the date and a few words of conte
 - 2026-12-08: In BibTeX entries, `url` is the paper's "Publisher's Version" link when it has one; otherwise
   it is the paper's page on this site (`layouts/_partials/functions/bibtex.html`). Keep the link label exactly
   "Publisher's Version" on new papers so this works.
+- 2026-12-08: The homepage lists the 10 most recent publications (not working papers or papers under review),
+  replacing the research area summary. Order: Forthcoming first, then by year, newest first (2026, 2025, ...).
+  Set in `hugo-site/layouts/landing/list.html`; the count can be changed with `params.home_recent.count`.
