@@ -43,7 +43,9 @@ research_areas: ["public-opinion"]       # see list below
 4. Upload the PDF to `hugo-site/static/files/` with the same filename.
 5. Optional: drop a journal cover image named `featured.jpg` into the paper's folder.
 
-The "See Also" links, the Research page, the homepage research areas, and search all update automatically.
+The "See Also" links, the Research page, the homepage list of the 10 most recent publications, and search all update automatically.
+The homepage list shows only journal articles, books, and book chapters that are in print or forthcoming. To keep a reply,
+comment, or other short piece off it, add `home_exclude: true` to that paper's `index.md`.
 
 ## Add a conference presentation
 
@@ -52,7 +54,10 @@ Create `hugo-site/content/talk/<short-slug>/index.md` with `title`, `date`, `aut
 
 ## Add a media link
 
-Edit `hugo-site/content/media/index.md` and add a line under the right heading, following the existing pattern.
+**Press coverage:** add an entry to `hugo-site/data/news.yaml` with `title`, `url`, `outlet`, and `date`. The Media page shows the newest 10
+and the full list is at `/news/`; both update automatically.
+
+**Op-eds, blog posts, and public talks:** edit `hugo-site/content/media/index.md` and add a line under the right heading, following the existing pattern.
 
 **Research area names:** `public-opinion`, `campaigns-elections`, `survey-methods`, `religion-politics`. To rename an area or add a new one, edit
 `hugo-site/data/research_areas.json`.
