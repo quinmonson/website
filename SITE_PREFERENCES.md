@@ -64,7 +64,7 @@ edit the old one instead of leaving both.
   with co-authors in parentheses at the end.
 - Button and section labels live in `hugo-site/i18n/en.yaml`, not in templates.
 - Footer credit is off (`params.mysite.credit: false`); the invisible marker stays on (`discovery: true`).
-- The phone number from the vita is not shown on the Contact page (left off pending Quin's OK).
+- The Contact page shows Quin's BYU office phone, 801-422-8017 (see Quin's preferences, 2026-12-23).
 - Discrepancies between sources are flagged with a hidden `FLAG FOR OWNER` comment, never silently fixed.
 
 ## Quin's preferences
@@ -91,3 +91,5 @@ Add new standing rules here, newest last, with the date and a few words of conte
   added without Quin's OK.
 - 2026-12-08: Replies, comments, and other short pieces that are not full articles stay off the homepage list
   (e.g. "Reply to Mitterer"). Mark them with `home_exclude: true` in the paper's front matter; they stay on the Research page.
+- 2026-12-23: The Contact page lists Quin's BYU office phone, 801-422-8017. Use this number even when the vita lists a
+  different one, and do not replace it from a new vita unless Quin says so.
