@@ -8,5 +8,5 @@ doi: "10.1046/j.1468-5906.2003.00206.x"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1046/j.1468-5906.2003.00206.x"
-research_areas: ["religion-politics", "campaigns-elections"]
+research_areas: ["campaigns-elections", "religion-politics"]
 ---

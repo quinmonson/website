@@ -5,5 +5,5 @@ authors: ["Charles D. Crabtree", "John B. Holbein", "Cecilia Hyunjung Mo", "J. Q
 publication_types: ["journal_article"]
 publication: "American Political Science Review"
 status: "Forthcoming"
-research_areas: ["public-opinion"]
+research_areas: ["public-opinion", "survey-methods", "race-discrimination"]
 ---

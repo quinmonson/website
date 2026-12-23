@@ -7,5 +7,5 @@ publication: "In Shauna Shames, Rachel I. Bernhard, Mirya R. Holman, and Dawn La
 links:
   - name: "Publisher's Version"
     url: "http://tupress.temple.edu/book/20000000009911"
-research_areas: ["campaigns-elections"]
+research_areas: ["campaigns-elections", "gender-representation"]
 ---

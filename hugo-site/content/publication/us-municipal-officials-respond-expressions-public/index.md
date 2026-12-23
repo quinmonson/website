@@ -5,5 +5,5 @@ authors: ["Adam M. Dynes", "Christopher F. Karpowitz", "J. Quin Monson"]
 publication_types: ["journal_article"]
 publication: "British Journal of Political Science"
 status: "Forthcoming"
-research_areas: ["public-opinion"]
+research_areas: ["public-opinion", "survey-methods"]
 ---

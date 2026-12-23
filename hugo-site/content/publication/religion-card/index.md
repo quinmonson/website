@@ -8,5 +8,5 @@ doi: "10.1093/poq/nfn032"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1093/poq/nfn032"
-research_areas: ["religion-politics", "campaigns-elections", "public-opinion"]
+research_areas: ["public-opinion", "campaigns-elections", "religion-politics"]
 ---

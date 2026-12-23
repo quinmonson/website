@@ -7,5 +7,5 @@ publication: "In Bruce E. Cain, Todd Donovan, and Caroline J. Tolbert, eds. Demo
 links:
   - name: "Publisher's Version"
     url: "https://www.brookings.edu/book/democracy-in-the-states/"
-research_areas: ["survey-methods", "campaigns-elections", "public-opinion"]
+research_areas: ["public-opinion", "campaigns-elections", "survey-methods", "election-administration"]
 ---

@@ -7,5 +7,5 @@ publication: "Revised and Expanded Report to the Utah Lieutenant Governor's Offi
 links:
   - name: "Read the report"
     url: "http://le.utah.gov/interim/2014/pdf/00004330.pdf"
-research_areas: ["campaigns-elections"]
+research_areas: ["campaigns-elections", "election-administration"]
 ---

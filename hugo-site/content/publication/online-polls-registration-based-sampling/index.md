@@ -8,5 +8,5 @@ doi: "10.1093/pan/mpt023"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1093/pan/mpt023"
-research_areas: ["survey-methods", "campaigns-elections"]
+research_areas: ["campaigns-elections", "survey-methods"]
 ---

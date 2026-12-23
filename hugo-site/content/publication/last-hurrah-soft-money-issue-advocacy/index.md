@@ -7,5 +7,5 @@ publication: "Edited volume. Washington, D.C.: Brookings Institution Press"
 links:
   - name: "Publisher's Version"
     url: "https://www.brookings.edu/book/the-last-hurrah/"
-research_areas: ["campaigns-elections"]
+research_areas: ["campaigns-elections", "campaign-finance"]
 ---

@@ -7,5 +7,5 @@ publication: "In David B. Magleby, J. Quin Monson, and Kelly Patterson, eds. Dan
 links:
   - name: "Publisher's Version"
     url: "https://www.amazon.com/Dancing-without-Partners-Presidential-Campaigning/dp/0742553507/"
-research_areas: ["campaigns-elections"]
+research_areas: ["campaigns-elections", "campaign-finance"]
 ---

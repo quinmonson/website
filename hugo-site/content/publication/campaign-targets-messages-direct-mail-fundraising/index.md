@@ -8,5 +8,5 @@ doi: "10.1007/s11109-013-9230-8"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1007/s11109-013-9230-8"
-research_areas: ["campaigns-elections"]
+research_areas: ["campaigns-elections", "campaign-finance"]
 ---

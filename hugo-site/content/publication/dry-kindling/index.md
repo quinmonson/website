@@ -7,5 +7,5 @@ publication: "In J. Matthew Wilson, ed. From Pews to Polling Places: Faith and P
 links:
   - name: "Publisher's Version"
     url: "http://press.georgetown.edu/book/georgetown/pews-polling-places"
-research_areas: ["religion-politics", "survey-methods"]
+research_areas: ["survey-methods", "religion-politics"]
 ---

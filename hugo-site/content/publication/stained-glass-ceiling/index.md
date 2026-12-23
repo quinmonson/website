@@ -8,5 +8,5 @@ doi: "10.1007/s11109-012-9200-6"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1007/s11109-012-9200-6"
-research_areas: ["religion-politics", "public-opinion"]
+research_areas: ["public-opinion", "religion-politics"]
 ---

@@ -57,7 +57,8 @@ edit the old one instead of leaving both.
   unless Quin asks for them.
 - One folder per paper in `content/publication/<short-slug>/index.md`; one per talk in `content/talk/<short-slug>/index.md`.
   Slugs are short, lowercase, and hyphenated. Copy an existing item as a template.
-- Research areas: `public-opinion`, `campaigns-elections`, `survey-methods`, `religion-politics`
+- Research areas: `public-opinion`, `campaigns-elections`, `survey-methods`, `religion-politics`,
+  `election-administration`, `campaign-finance`, `gender-representation`, `race-discrimination`
   (defined in `hugo-site/data/research_areas.json`).
 - Talk `event:` lines read as a phrase that follows "presented at", e.g. "the 2024 annual meeting of the ...".
 - Media items: one bullet each, newest first, under "In the News", "Op-eds and Blog Posts", or "Public Talks and Workshops",

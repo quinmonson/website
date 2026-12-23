@@ -8,5 +8,5 @@ doi: "10.1177/1065912908324870"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1177/1065912908324870"
-research_areas: ["survey-methods", "campaigns-elections", "public-opinion"]
+research_areas: ["public-opinion", "campaigns-elections", "survey-methods", "election-administration"]
 ---

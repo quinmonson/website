@@ -7,5 +7,5 @@ publication: "In John Green and Daniel J. Coffey, eds. The State of the Parties,
 links:
   - name: "Publisher's Version"
     url: "https://www.amazon.com/State-Parties-Contemporary-Movements-Organizations/dp/0742553221/ref=sr_1_10?dchild=1&qid=1619473806&refinements=p_27%3ADaniel+J.+Coffey&s=books&sr=1-10&text=Daniel+J.+Coffey"
-research_areas: ["campaigns-elections"]
+research_areas: ["campaigns-elections", "campaign-finance"]
 ---
