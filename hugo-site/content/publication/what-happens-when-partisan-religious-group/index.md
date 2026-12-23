@@ -7,5 +7,5 @@ publication: "In Reconsidering Parties and Partisanship, eds. Christopher F. Kar
 links:
   - name: "Publisher's Version"
     url: "https://press.umich.edu/Books/R/Reconsidering-Parties-and-Partisanship3"
-research_areas: ["campaigns-elections", "religion-politics"]
+research_areas: ["campaigns-elections", "religion-politics", "public-opinion"]
 ---

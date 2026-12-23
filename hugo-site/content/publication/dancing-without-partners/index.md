@@ -7,5 +7,5 @@ publication: "Edited volume. Lanham, MD: Rowman and Littlefield"
 links:
   - name: "Publisher's Version"
     url: "https://rowman.com/ISBN/9780742553491/Dancing-without-Partners-How-Candidates-Parties-and-Interest-Groups-Interact-in-the-Presidential-Campaign"
-research_areas: ["campaigns-elections", "campaign-finance"]
+research_areas: ["campaigns-elections"]
 ---

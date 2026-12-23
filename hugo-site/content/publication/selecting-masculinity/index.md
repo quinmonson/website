@@ -8,5 +8,5 @@ doi: "10.1017/S0003055423000783"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1017/S0003055423000783"
-research_areas: ["campaigns-elections", "gender-representation"]
+research_areas: ["campaigns-elections", "gender-representation", "survey-methods"]
 ---

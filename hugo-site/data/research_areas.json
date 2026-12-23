@@ -8,7 +8,6 @@
         { "slug": "survey-methods", "title": "Survey and Experimental Methods" },
         { "slug": "religion-politics", "title": "Religion and Politics" },
         { "slug": "election-administration", "title": "Election Administration and Voter Confidence" },
-        { "slug": "campaign-finance", "title": "Campaign Finance and Interest Groups" },
         { "slug": "gender-representation", "title": "Gender and Political Representation" },
         { "slug": "race-discrimination", "title": "Race and Discrimination" }
       ]

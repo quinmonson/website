@@ -4,5 +4,5 @@ date: 2003-12-01
 authors: ["David B. Magleby", "J. Quin Monson"]
 publication_types: ["report"]
 publication: "Center for the Study of Elections and Democracy, Brigham Young University"
-research_areas: ["campaigns-elections", "campaign-finance"]
+research_areas: ["campaigns-elections"]
 ---

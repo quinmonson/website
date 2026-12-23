@@ -7,5 +7,5 @@ publication: "In David B. Magleby, J. Quin Monson, and Kelly Patterson, eds. Ele
 links:
   - name: "Publisher's Version"
     url: "https://www.amazon.com/Electing-Congress-New-Rules-Game/dp/0132438674/"
-research_areas: ["campaigns-elections", "campaign-finance"]
+research_areas: ["campaigns-elections"]
 ---

@@ -7,5 +7,5 @@ publication: "Edited volume. Upper Saddle River, NJ: Prentice Hall"
 links:
   - name: "Publisher's Version"
     url: "https://www.amazon.com/Electing-Congress-New-Rules-Game/dp/0132438674"
-research_areas: ["campaigns-elections", "campaign-finance"]
+research_areas: ["campaigns-elections"]
 ---
