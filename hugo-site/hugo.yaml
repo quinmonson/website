@@ -67,8 +67,8 @@ menu:
     - name: Research
       url: /publication/
       weight: 20
-    - name: Presentations
-      url: /talk/
+    - name: Teaching
+      url: /teaching/
       weight: 30
     - name: Media
       url: /media/

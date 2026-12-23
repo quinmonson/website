@@ -24,6 +24,6 @@ cd /tmp/site && python3 -m http.server 8765   # http://localhost:8765/website/
 - Writing style: avoid dashes in site copy unless necessary.
 - Footer credit `params.mysite.credit: false`; invisible marker `discovery: true` (from the form).
 - The form asked to share name, institution, and email with the mysite team AFTER the site is published. Done Nov 20 2026; do not send again.
-- Pages: Home (intro + 10 most recent publications), Bio & C.V., Research, Presentations, Media (with the full press list at `/news/`, not in the menu), Contact. No People, Teaching, Software, or Data pages (nothing provided on the form).
+- Pages: Home (intro + 10 most recent publications), Bio & C.V., Research, Teaching, Media (with the full press list at `/news/`, not in the menu), Contact. Presentations (`/talk/`) is not in the menu; the Research page links to it. No People, Software, or Data pages (nothing provided on the form).
 - Citations use "J. Quin Monson" (`params.owner.name`); display name is "Quin Monson".
 - Content was parsed from the Oct 7 2026 C.V. Search for `FLAG FOR OWNER` for open questions.

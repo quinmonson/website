@@ -8,4 +8,4 @@ tabs:
   - { id: presentations,  label: tab_presentations }
 ---
 
-Articles, books, book chapters, reports, and conference presentations. If you would like a copy of something you can't access, email me at [Quin.Monson@byu.edu](mailto:Quin.Monson@byu.edu).
+Articles, books, book chapters, reports, and conference presentations. If you would like a copy of something you can't access, email me at [Quin.Monson@byu.edu](mailto:Quin.Monson@byu.edu). Conference papers are also listed by year on the [Presentations]({{< staticrel "talk/" >}}) page.
