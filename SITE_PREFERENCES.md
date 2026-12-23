@@ -92,4 +92,5 @@ Add new standing rules here, newest last, with the date and a few words of conte
 - 2026-12-08: Replies, comments, and other short pieces that are not full articles stay off the homepage list
   (e.g. "Reply to Mitterer"). Mark them with `home_exclude: true` in the paper's front matter; they stay on the Research page.
 - 2026-12-23: The Contact page lists Quin's BYU office phone, 801-422-8017. Use this number even when the vita lists a
-  different one, and do not replace it from a new vita unless Quin says so.
+  different one, and do not replace it from a new vita unless Quin says so. The C.V. PDF keeps
+  the phone number printed on the vita; the two are meant to differ.
