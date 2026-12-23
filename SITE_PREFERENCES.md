@@ -107,3 +107,4 @@ Add new standing rules here, newest last, with the date and a few words of conte
   and a link. Courses from the last two years get a fuller entry; older ones get one line. Syllabi are in
   `static/files/syllabi/`. Before adding one, remove Zoom links, meeting IDs, and passcodes, and check for personal
   details about students or teaching assistants.
+- 2026-12-23: Leave University 101 off the Teaching page. Quin taught it once and is unlikely to teach it again soon.

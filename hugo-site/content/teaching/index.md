@@ -37,7 +37,6 @@ Guest speakers introduce career options for political science students, includin
 
 ## Earlier Courses
 
-- **University 101: BYU Foundations for Student Success.** Introduces first-semester students to the mission, community, and resources of the university. [Syllabus, Fall 2024 (PDF)]({{< staticrel "files/syllabi/univ-101-fall-2024.pdf" >}})
 - **FHSS 400: Civic Engagement Leadership Capstone.** The culminating course of the civic engagement leadership minor, in which each student designs and leads a project with a community organization. [Syllabus, Winter 2024 (PDF)]({{< staticrel "files/syllabi/fhss-400-winter-2024.pdf" >}})
 - **FHSS 300: Civic Engagement Leadership Group Projects.** Student teams design and complete a civic improvement project with a community partner. [Syllabus, Fall 2023 (PDF)]({{< staticrel "files/syllabi/fhss-300-fall-2023.pdf" >}})
 - **FHSS 200: Introduction to Civic Engagement Leadership.** Introduces the ways people take part in civic life, through case studies, volunteering, and guest speakers. [Syllabus, Fall 2023 (PDF)]({{< staticrel "files/syllabi/fhss-200-fall-2023.pdf" >}})
