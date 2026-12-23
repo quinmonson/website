@@ -17,14 +17,15 @@ Most rendering is project-owned; Blox supplies the Tailwind pipeline, colour-the
 - `layouts/baseof.html`: shell with skip link, header, main, footer, and search modal.
 - `layouts/_partials/site_head.html`: replaces Blox's head. It adds a custom favicon, self-hosted fonts, OG tags, `scholarly_meta.html`, and `mysite_meta.html`, and drops Blox's generator tag and icon.
 - `components/headers/navbar.html`: brand = owner's name linking home; links on the right; search is an icon only (labelled in the mobile menu); hamburger on the right on mobile.
-- `landing/list.html`: the homepage. A hero with a 4:5 portrait photo (rounded corners) on the left and the short intro from `content/_index.md` on the right (stacked on phones), with buttons for Bio & C.V., Research, Media, Contact, the C.V. PDF, and Google Scholar. Below it, a Research Areas grid: each area shows its picks from `data/featured_publications.yaml`, or else its three newest journal articles, books, and chapters.
+- `landing/list.html`: the homepage. A hero with a 4:5 portrait photo (rounded corners) on the left and the short intro from `content/_index.md` on the right (stacked on phones), with buttons for Bio & C.V., Research, Media, Contact, the C.V. PDF, and Google Scholar. Below it, Recent Publications: the 10 newest journal articles, books, and book chapters, with forthcoming items first. Reports, working papers, papers under review, and anything marked `home_exclude: true` are left out. `params.home_recent.count` changes the number. The rule is in `SITE_PREFERENCES.md`.
 - Bio & C.V. is its own page, `content/bio/index.md`, built from the C.V.
 - `publication/list.html`: the Research page. All items are server rendered with `data-tab`/`data-year`/`data-types`/`data-areas`; one vanilla JS IIFE handles tabs, search, area, type, year, sort, BibTeX export, and hash state (`#tab&area=…&q=…&years=…&types=…&sort=…`).
 - `talk/list.html`: the Presentations page, conference papers from `content/talk/` grouped by year, newest first.
-- `content/media/index.md`: the Media page (op-eds, blog posts, public talks), plain Markdown.
+- `content/media/index.md`: the Media page. In the News shows the newest 10 stories from `data/news.yaml` through the `news` shortcode; Op-eds and Blog Posts and Public Talks and Workshops are plain Markdown.
+- `content/news/index.md`: the full press list at `/news/`, grouped by year, from the same data file. It is linked from the Media page and is not in the menu.
 - `_partials/work_single.html`: detail page for publications and talks. It never shows the publication_type label or repeats the title in the citation line.
 - `_partials/related_finder.html`: See Also, computed at build time (explicit related_* → reverse `related_paper` → response-paper pinning → book editions → see_also → dataverse_url/inline Dataverse URL → area siblings (+3) → title tokens (+2), shared co-authors excluding owner (+1, with last-name fuzzy match), shared tags (+2); threshold 4, or 2 when fewer than 3 explicit picks; cap 8; title dedupe).
-- Unused template leftovers, kept for possible future use: `software/` layouts, `_partials/people_list.html`, `data/coauthors.json`, and `data/writings_legacy_map.json` (empty). There is no People page. The `author` taxonomy is disabled (`disableKinds: [taxonomy, term]`).
+- Unused template leftovers, kept for possible future use: `software/` layouts, `_partials/people_list.html`, `data/coauthors.json`, `data/writings_legacy_map.json` (empty), and `data/featured_publications.yaml` (picks for the former homepage research areas grid). There is no People page. The `author` taxonomy is disabled (`disableKinds: [taxonomy, term]`).
 - `content/_content.gotmpl` generates short-URL redirect pages from `data/redirects.yaml`.
 - Tab assignment: `data/writings_legacy_map.json` first, then `publication_types`.
 
@@ -42,4 +43,4 @@ Most rendering is project-owned; Blox supplies the Tailwind pipeline, colour-the
 - One source of truth per fact; homepage intro ≠ bio; no process commentary on visible pages; labels in `i18n/en.yaml`.
 - Always light mode. Colours are tokens in `assets/css/custom.css`.
 - `params.mysite.credit` (false per form) and `params.mysite.discovery` (true per form).
-- `params.google_site_verification` emits the Google Search Console `<meta name="google-site-verification">` tag (in `site_head.html`); keep it, or Search Console loses verification.
+- `params.google_site_verification` is not set in `hugo.yaml`. If it is ever set, `site_head.html` emits the Google Search Console `<meta name="google-site-verification">` tag; keep it from then on, or Search Console loses verification.
