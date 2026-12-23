@@ -52,6 +52,11 @@ comment, or other short piece off it, add `home_exclude: true` to that paper's `
 Create `hugo-site/content/talk/<short-slug>/index.md` with `title`, `date`, `authors`,
 `publication_types: ["presentation"]`, and `event: "the 2027 annual meeting of the ..."`. Copy any existing talk as a template.
 
+## Update the Teaching page
+
+Edit `hugo-site/content/teaching/index.md`. Upload the syllabus PDF to `hugo-site/static/files/syllabi/`, named like
+`poli-305-fall-2026.pdf`, and point the course's link to it. Remove Zoom links and passcodes from the PDF first.
+
 ## Add a media link
 
 **Press coverage:** add an entry to `hugo-site/data/news.yaml` with `title`, `url`, `outlet`, and `date`. The Media page shows the newest 10

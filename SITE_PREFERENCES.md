@@ -53,8 +53,8 @@ edit the old one instead of leaving both.
 
 ## Conventions (inferred from the site as built, Nov 2026)
 
-- Pages: Home, Bio & C.V., Research, Presentations, Media, Contact. No People, Teaching, Software, or Data pages
-  unless Quin asks for them.
+- Pages in the menu: Home, Bio & C.V., Research, Teaching, Media, Contact. The Presentations page (`/talk/`) stays online and is
+  linked from the Research page. No People, Software, or Data pages unless Quin asks for them.
 - One folder per paper in `content/publication/<short-slug>/index.md`; one per talk in `content/talk/<short-slug>/index.md`.
   Slugs are short, lowercase, and hyphenated. Copy an existing item as a template.
 - Research areas: `public-opinion`, `campaigns-elections`, `survey-methods`, `religion-politics`,
@@ -102,3 +102,9 @@ Add new standing rules here, newest last, with the date and a few words of conte
   the phone number printed on the vita; the two are meant to differ.
 - 2026-12-23: No campaign finance and interest groups research area (Quin does little work there now). Those papers go under
   American Campaigns and Elections. Quin reviewed the paper assignments by hand, so a new vita must not change them.
+- 2026-12-23: The Teaching page (`content/teaching/index.md`) replaced Presentations in the menu. It lists only the most recent
+  syllabus for courses taught fairly recently: course number, title, a one to two sentence description built from the syllabus,
+  and a link. Courses from the last two years get a fuller entry; older ones get one line. Syllabi are in
+  `static/files/syllabi/`. Before adding one, remove Zoom links, meeting IDs, and passcodes, and check for personal
+  details about students or teaching assistants.
+- 2026-12-23: Leave University 101 off the Teaching page. Quin taught it once and is unlikely to teach it again soon.
