@@ -38,7 +38,7 @@ edit the old one instead of leaving both.
    so those edits are protected.
 3. Compare the new vita to the current site, section by section:
    - Bio & C.V. page (`content/bio/index.md`): positions, education, honors, grants.
-   - Research (`content/publication/`): new items, items that moved from forthcoming or under review to published,
+   - Research (`content/publication/`): new items, items that moved from forthcoming to published (see the 2026-12-23 rule on papers under review),
      changed citation details (volume, issue, pages, DOI).
    - Presentations (`content/talk/`): new conference papers.
    - Media (`content/media/index.md`): new op-eds, blog posts, and public talks.
@@ -91,6 +91,11 @@ Add new standing rules here, newest last, with the date and a few words of conte
   added without Quin's OK.
 - 2026-12-08: Replies, comments, and other short pieces that are not full articles stay off the homepage list
   (e.g. "Reply to Mitterer"). Mark them with `home_exclude: true` in the paper's front matter; they stay on the Research page.
+- 2026-12-23: Never say on a page that a paper is under review or name the journal reviewing it (that includes revise and
+  resubmit), and have no filter category for such papers. Review is supposed to be anonymous. The paper itself may stay on
+  the Research page with `publication_types: ["working_paper"]`, `status: "Unpublished paper"`, no `publication:` line, and
+  the date it was last presented, so it does not sort to the top. The C.V. PDF stays exactly as Quin supplies it,
+  including its Under Review section and phone number.
 - 2026-12-23: The Contact page lists Quin's BYU office phone, 801-422-8017. Use this number even when the vita lists a
   different one, and do not replace it from a new vita unless Quin says so. The C.V. PDF keeps
   the phone number printed on the vita; the two are meant to differ.

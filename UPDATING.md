@@ -26,7 +26,7 @@ All site files live in the `hugo-site/` folder.
 title: "Paper Title"
 date: 2026-05-01
 authors: ["J. Quin Monson", "Co Author"]
-publication_types: ["journal_article"]  # or book, edited_book, book_chapter, report, working_paper
+publication_types: ["journal_article"]  # or book, edited_book, book_chapter, report
 status: "Forthcoming"                    # optional: shown instead of the year
 publication: "Journal Name 12 (3): 45–67"
 doi: "10.xxxx/xxxxx"

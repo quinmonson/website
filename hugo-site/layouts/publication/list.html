@@ -71,7 +71,7 @@
       <fieldset id="pub-types" class="filter-group" hidden>
         <legend class="filter-label">{{ i18n "filter_type" }}</legend>
         <div class="check-list">
-          {{- range slice "journal_article" "book" "edited_book" "book_chapter" "report" "working_paper" "presentation" }}
+          {{- range slice "journal_article" "book" "edited_book" "book_chapter" "report" "presentation" }}
           <label class="check-row" data-type-row="{{ . }}"><input type="checkbox" value="{{ . }}"> <span>{{ i18n (printf "type_%s" .) }}</span></label>
           {{- end }}
         </div>
