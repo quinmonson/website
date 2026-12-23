@@ -5,8 +5,11 @@
       "areas": [
         { "slug": "public-opinion", "title": "Public Opinion" },
         { "slug": "campaigns-elections", "title": "American Campaigns and Elections" },
-        { "slug": "survey-methods", "title": "Survey Research Methods" },
-        { "slug": "religion-politics", "title": "Religion and Politics" }
+        { "slug": "survey-methods", "title": "Survey and Experimental Methods" },
+        { "slug": "religion-politics", "title": "Religion and Politics" },
+        { "slug": "election-administration", "title": "Election Administration and Voter Confidence" },
+        { "slug": "gender-representation", "title": "Gender and Political Representation" },
+        { "slug": "race-discrimination", "title": "Race and Discrimination" }
       ]
     }
   ]

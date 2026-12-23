@@ -8,5 +8,5 @@ doi: "10.1086/708952"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1086/708952"
-research_areas: ["campaigns-elections"]
+research_areas: ["campaigns-elections", "race-discrimination", "survey-methods"]
 ---

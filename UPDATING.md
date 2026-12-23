@@ -59,7 +59,7 @@ and the full list is at `/news/`; both update automatically.
 
 **Op-eds, blog posts, and public talks:** edit `hugo-site/content/media/index.md` and add a line under the right heading, following the existing pattern.
 
-**Research area names:** `public-opinion`, `campaigns-elections`, `survey-methods`, `religion-politics`. To rename an area or add a new one, edit
+**Research area names:** `public-opinion`, `campaigns-elections`, `survey-methods`, `religion-politics`, `election-administration`, `gender-representation`, `race-discrimination`. To rename an area or add a new one, edit
 `hugo-site/data/research_areas.json`.
 Research areas appear as a filter on the Research page.
 

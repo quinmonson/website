@@ -8,5 +8,5 @@ doi: "10.1111/jssr.12769"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1111/jssr.12769"
-research_areas: ["religion-politics", "public-opinion"]
+research_areas: ["public-opinion", "religion-politics", "race-discrimination"]
 ---

@@ -7,5 +7,5 @@ publication: "In David E. Campbell, ed. A Matter of Faith: Religion in the 2004 
 links:
   - name: "Publisher's Version"
     url: "https://www.amazon.com/Matter-Faith-Religion-Presidential-Election/dp/0815713274/ref=sr_1_1"
-research_areas: ["religion-politics", "campaigns-elections"]
+research_areas: ["campaigns-elections", "religion-politics"]
 ---

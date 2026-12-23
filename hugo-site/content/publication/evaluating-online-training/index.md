@@ -4,5 +4,5 @@ date: 2009-03-01
 authors: ["Stephen T. Mockabee", "J. Quin Monson", "Kelly D. Patterson"]
 publication_types: ["report"]
 publication: "Center for the Study of Elections and Democracy, Brigham Young University"
-research_areas: ["survey-methods", "campaigns-elections"]
+research_areas: ["campaigns-elections", "survey-methods", "election-administration"]
 ---

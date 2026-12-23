@@ -4,5 +4,5 @@ date: 2008-02-01
 authors: ["Center for the Study of Elections and Democracy"]
 publication_types: ["report"]
 publication: "Center for the Study of Elections and Democracy, Brigham Young University"
-research_areas: ["campaigns-elections"]
+research_areas: ["campaigns-elections", "election-administration"]
 ---

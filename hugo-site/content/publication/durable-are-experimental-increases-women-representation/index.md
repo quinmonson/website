@@ -9,5 +9,5 @@ doi: "10.1017/XPS.2026.10036"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1017/XPS.2026.10036"
-research_areas: ["campaigns-elections", "public-opinion"]
+research_areas: ["public-opinion", "campaigns-elections", "survey-methods", "gender-representation"]
 ---

@@ -7,5 +7,5 @@ publication: "In David B. Magleby and J. Quin Monson, eds. The Last Hurrah? Soft
 links:
   - name: "Publisher's Version"
     url: "https://www.brookings.edu/book/the-last-hurrah/"
-research_areas: ["survey-methods", "campaigns-elections"]
+research_areas: ["campaigns-elections", "survey-methods"]
 ---

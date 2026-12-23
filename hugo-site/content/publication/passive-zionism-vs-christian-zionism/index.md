@@ -7,5 +7,5 @@ publication: "In Mark S. Diamond and Andrew C. Reed, eds. Covenants and Communit
 links:
   - name: "Publisher's Version"
     url: "https://www.ccarpress.org/shopping_product_detail.asp?pid=50533"
-research_areas: ["religion-politics", "public-opinion"]
+research_areas: ["public-opinion", "religion-politics"]
 ---

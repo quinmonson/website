@@ -57,7 +57,8 @@ edit the old one instead of leaving both.
   unless Quin asks for them.
 - One folder per paper in `content/publication/<short-slug>/index.md`; one per talk in `content/talk/<short-slug>/index.md`.
   Slugs are short, lowercase, and hyphenated. Copy an existing item as a template.
-- Research areas: `public-opinion`, `campaigns-elections`, `survey-methods`, `religion-politics`
+- Research areas: `public-opinion`, `campaigns-elections`, `survey-methods`, `religion-politics`,
+  `election-administration`, `gender-representation`, `race-discrimination`
   (defined in `hugo-site/data/research_areas.json`).
 - Talk `event:` lines read as a phrase that follows "presented at", e.g. "the 2024 annual meeting of the ...".
 - Media items: one bullet each, newest first, under "In the News", "Op-eds and Blog Posts", or "Public Talks and Workshops",
@@ -99,3 +100,5 @@ Add new standing rules here, newest last, with the date and a few words of conte
 - 2026-12-23: The Contact page lists Quin's BYU office phone, 801-422-8017. Use this number even when the vita lists a
   different one, and do not replace it from a new vita unless Quin says so. The C.V. PDF keeps
   the phone number printed on the vita; the two are meant to differ.
+- 2026-12-23: No campaign finance and interest groups research area (Quin does little work there now). Those papers go under
+  American Campaigns and Elections. Quin reviewed the paper assignments by hand, so a new vita must not change them.

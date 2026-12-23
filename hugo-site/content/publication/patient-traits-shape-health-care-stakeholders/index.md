@@ -8,5 +8,5 @@ doi: "10.1038/s41562-021-01280-9"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1038/s41562-021-01280-9"
-research_areas: ["public-opinion"]
+research_areas: ["public-opinion", "survey-methods"]
 ---

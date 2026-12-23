@@ -8,5 +8,5 @@ doi: "10.1007/s11109-012-9202-4"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1007/s11109-012-9202-4"
-research_areas: ["campaigns-elections", "public-opinion"]
+research_areas: ["public-opinion", "campaigns-elections", "election-administration"]
 ---

@@ -8,5 +8,5 @@ doi: "10.1111/0021-8294.00084"
 links:
   - name: "Publisher's Version"
     url: "https://doi.org/10.1111/0021-8294.00084"
-research_areas: ["religion-politics", "survey-methods"]
+research_areas: ["survey-methods", "religion-politics"]
 ---
