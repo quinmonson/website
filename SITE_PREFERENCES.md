@@ -107,5 +107,6 @@ Add new standing rules here, newest last, with the date and a few words of conte
   and a link. Courses from the last two years get a fuller entry; older ones get one line. Syllabi are in
   `static/files/syllabi/`. Before adding one, remove Zoom links, meeting IDs, and passcodes, and check for personal
   details about students or teaching assistants.
-- 2026-12-23: Leave University 101 off the Teaching page. Quin taught it once and is unlikely to teach it again soon.
+- 2026-12-24: Past courses go under "Other Courses Taught" on the Teaching page with number and title only, no syllabus or dates.
+  University 101 belongs there, without a syllabus, since Quin taught it only once.
 - 2026-12-24: No intro sentence or subtitle on the Teaching page; the headings and labels speak for themselves.
