@@ -111,3 +111,5 @@ Add new standing rules here, newest last, with the date and a few words of conte
   number: number, title, and a one-line description Quin approved, plus a syllabus link where one is posted. A course taught elsewhere goes last, with the
   university in parentheses. University 101 is listed without a syllabus, since Quin taught it only once.
 - 2026-12-24: No intro sentence or subtitle on the Teaching page; the headings and labels speak for themselves.
+- 2026-12-24: The bio on the Bio & C.V. page is in the first person and informal, with personal details Quin approved. The home page
+  introduction stays short and in the third person. Quin approved both texts word for word, so a new vita must not rewrite them.
