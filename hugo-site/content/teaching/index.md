@@ -34,27 +34,19 @@ Guest speakers introduce career options for political science students, includin
 
 [Syllabus, Winter 2025 (PDF)]({{< staticrel "files/syllabi/poli-398-winter-2025.pdf" >}})
 
-## Earlier Courses
-
-- **FHSS 400: Civic Engagement Leadership Capstone.** The culminating course of the civic engagement leadership minor, in which each student designs and leads a project with a community organization. [Syllabus, Winter 2024 (PDF)]({{< staticrel "files/syllabi/fhss-400-winter-2024.pdf" >}})
-- **FHSS 300: Civic Engagement Leadership Group Projects.** Student teams design and complete a civic improvement project with a community partner. [Syllabus, Fall 2023 (PDF)]({{< staticrel "files/syllabi/fhss-300-fall-2023.pdf" >}})
-- **FHSS 200: Introduction to Civic Engagement Leadership.** Introduces the ways people take part in civic life, through case studies, volunteering, and guest speakers. [Syllabus, Fall 2023 (PDF)]({{< staticrel "files/syllabi/fhss-200-fall-2023.pdf" >}})
-- **Political Science 110: American Government and Politics.** Introduces the institutions and processes of American government, from the Constitution to elections, parties, and public opinion. [Syllabus, Winter 2022 (PDF)]({{< staticrel "files/syllabi/poli-110-winter-2022.pdf" >}})
-
-## Other Courses Taught
-
-### Brigham Young University
+## Previous Courses
 
 - University 101: BYU Foundations for Student Success
+- Political Science 110: American Government and Politics. [Syllabus, Winter 2022 (PDF)]({{< staticrel "files/syllabi/poli-110-winter-2022.pdf" >}})
+- FHSS 200: Introduction to Civic Engagement Leadership. [Syllabus, Fall 2023 (PDF)]({{< staticrel "files/syllabi/fhss-200-fall-2023.pdf" >}})
 - Political Science 210: Principles of American Politics
+- FHSS 300: Civic Engagement Leadership Group Projects. [Syllabus, Fall 2023 (PDF)]({{< staticrel "files/syllabi/fhss-300-fall-2023.pdf" >}})
 - Political Science 315: U.S. Congress
 - Political Science 317: Public Opinion and Voting Behavior
 - Political Science 319R: Election Analysis
 - Political Science 391: Advanced Seminar on American Government and Politics (Washington Seminar)
+- FHSS 400: Civic Engagement Leadership Capstone. [Syllabus, Winter 2024 (PDF)]({{< staticrel "files/syllabi/fhss-400-winter-2024.pdf" >}})
 - Political Science 410: Religion and American Political Behavior
 - Political Science 410: Capstone Seminar on American Elections
 - Public Policy 502: Policy Process (graduate)
-
-### Ohio State University
-
-- Political Science 585: Introduction to Research Methods in Political Science
+- Political Science 585: Introduction to Research Methods in Political Science (Ohio State University)
