@@ -104,10 +104,10 @@ Add new standing rules here, newest last, with the date and a few words of conte
   American Campaigns and Elections. Quin reviewed the paper assignments by hand, so a new vita must not change them.
 - 2026-12-23: The Teaching page (`content/teaching/index.md`) replaced Presentations in the menu. It lists only the most recent
   syllabus for courses taught fairly recently: course number, title, a one to two sentence description built from the syllabus,
-  and a link. Only courses from the last two years get a full entry. Syllabi are in
+  and a link. Only courses from the last two years get the longer entry. Syllabi are in
   `static/files/syllabi/`. Before adding one, remove Zoom links, meeting IDs, and passcodes, and check for personal
   details about students or teaching assistants.
 - 2026-12-24: The Teaching page has two sections. "Recent Courses" has full entries. "Previous Courses" is one list ordered by course
-  number: number and title only, plus a syllabus link where one is posted. A course taught elsewhere goes last, with the
+  number: number, title, and a one-line description Quin approved, plus a syllabus link where one is posted. A course taught elsewhere goes last, with the
   university in parentheses. University 101 is listed without a syllabus, since Quin taught it only once.
 - 2026-12-24: No intro sentence or subtitle on the Teaching page; the headings and labels speak for themselves.
