@@ -1,6 +1,5 @@
 ---
 title: "Teaching"
-subtitle: "Courses at Brigham Young University, with the most recent syllabus for each"
 ---
 
 ## Recent Courses
