@@ -15,7 +15,16 @@ subtitle: "Press coverage, op-eds, blog posts, and public talks"
 - "[Across Faiths and Parties, Utahns Agree with President Oaks on Common Ground](https://www.utpoliticaltrends.com/thedeeperstate/oaks-constitution-day-speech-2026)." *Utah Political Trends*, September 24, 2026 (with Jade Burt).
 - "[Call Me a Utahn](https://www.utpoliticaltrends.com/thedeeperstate/call-me-a-utahn)." *Utah Political Trends*, July 22, 2021.
 - "[Latter-day Saint Support for Trump Is Strongly Connected to Christian Nationalism](https://religioninpublic.blog/2020/11/10/latter-day-saint-support-for-trump-is-strongly-connected-to-christian-nationalism/)." *Religion in Public*, November 10, 2020 (with Scott Riding).
+- "[Senator Lee and the Shutdown](https://utahdatapoints.com/2013/10/senator-lee-and-the-shutdown/)." *Utah Data Points*, October 9, 2013.
+- "[A Clear Majority of Utah Voters Want the Legislature to Impeach Swallow](https://utahdatapoints.com/2013/06/a-clear-majority-of-utah-voters-want-legislature-to-impeach-swallow/)." *Utah Data Points*, June 17, 2013.
+- "[Party Identification, Party Registration, and 'Unaffiliated' Voters](https://utahdatapoints.com/2012/12/party-identification-party-registration-and-unaffiliated-voters/)." *Utah Data Points*, December 22, 2012 (with Zach Smith).
+- "[How Deep Is Support for Romney Among Mormons Nationally?](https://utahdatapoints.com/2012/11/how-deep-is-support-for-romney-among-mormons-nationally/)" *Utah Data Points*, November 6, 2012.
+- "[What's Up with Senator Mike Lee's Favorability Rating? (Plus Oct 2012 Key Research Toplines)](https://utahdatapoints.com/2012/11/whats-up-with-senator-mike-lees-favorability-rating-plus-oct-2012-key-research-toplines/)." *Utah Data Points*, November 6, 2012.
+- "[Who Is Going to Win the Republican Senate Primary?](https://utahdatapoints.com/2012/06/who-is-going-to-win-the-republican-senate-primary/)" *Utah Data Points*, June 22, 2012.
 - "[Survey Clarifies Mormons' Beliefs About Race](https://www.deseret.com/2012/3/30/20403687/survey-clarifies-mormons-beliefs-about-race)." *Deseret News*, April 1, 2012 (with David E. Campbell and John C. Green).
+- "[Approval Ratings for Gov. Herbert and the State Legislature](https://utahdatapoints.com/2012/03/approval-ratings-for-gov-herbert-and-the-state-legislature/)." *Utah Data Points*, March 15, 2012.
+- "[Children and Dead People Are NOT Voting in Utah](https://utahdatapoints.com/2011/08/children-and-dead-people-are-not-voting-in-utah/)." *Utah Data Points*, August 16, 2011.
+- "[Did the Utah Compact Actually Change Attitudes About Immigration?](https://utahdatapoints.com/2011/04/did-the-utah-compact-actually-change-attitudes-about-immigration/)" *Utah Data Points*, April 20, 2011 (with Jordan Stauss).
 - "[Tolerance? We Have a Ways to Go](https://www.pressreader.com/usa/usa-today-us-edition/20091130/283377648053113)." *USA Today*, November 30, 2009 (with David E. Campbell and John C. Green).
 - "Salt Lake City's Mayoral Election Was Nonpartisan, or So the Law Says." *Salt Lake Tribune*, November 11, 2007 (with Kelly Patterson).
 - "The Religious Test." *USA Today*, January 21, 2007; republished in the *Deseret Morning News*, January 28, 2007 (with David E. Campbell).
