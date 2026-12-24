@@ -108,3 +108,4 @@ Add new standing rules here, newest last, with the date and a few words of conte
   `static/files/syllabi/`. Before adding one, remove Zoom links, meeting IDs, and passcodes, and check for personal
   details about students or teaching assistants.
 - 2026-12-23: Leave University 101 off the Teaching page. Quin taught it once and is unlikely to teach it again soon.
+- 2026-12-24: No intro sentence or subtitle on the Teaching page; the headings and labels speak for themselves.
