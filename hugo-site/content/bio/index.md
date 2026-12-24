@@ -5,7 +5,7 @@ subtitle: "Professor of Political Science, Brigham Young University"
 ---
 <p><a class="btn btn-primary" href="{{< staticrel "files/monson-cv.pdf" >}}">Download C.V. (PDF)</a></p>
 
-I'm a professor of political science at Brigham Young University, where I also serve as associate chair of the department. I study how Americans form political opinions and decide how to vote, and I'm especially interested in religion, campaigns, and confidence in elections. Much of my recent work uses surveys and field experiments to look at women's political representation and racial discrimination.
+I'm a professor of political science at Brigham Young University, where I study how Americans form political opinions and decide how to vote. I'm especially interested in religion, campaigns, and confidence in elections. Much of my recent work uses surveys and field experiments to look at women's political representation and racial discrimination.
 
 I got hooked on elections and survey research in the fall of 1992, when I took Political Science 317 from David Magleby at BYU and we conducted a statewide exit poll as a class. I've been interested in polling, elections, Utah politics, and religion and politics ever since. In graduate school at Ohio State University, I worked as a research associate at a brand new survey research lab directed by Paul Lavrakas, and that is where my interest in survey research really developed. I finished my Ph.D. in 2004.
 
