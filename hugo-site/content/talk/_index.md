@@ -1,4 +1,9 @@
 ---
+# There is no Presentations page. This only forwards old links to /talk/ to the Presentations tab on Research.
 title: "Presentations"
+type: redirect
+layout: single
+redirect_to: "publication/#presentations"
+private: true
+outputs: [HTML]
 ---
-Papers presented at academic conferences. Public talks and workshops are listed on the [Media]({{< staticrel "media/" >}}) page.
