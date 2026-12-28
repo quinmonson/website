@@ -43,14 +43,13 @@ research_areas: ["public-opinion"]       # see list below
 4. Upload the PDF to `hugo-site/static/files/` with the same filename.
 5. Optional: drop a journal cover image named `featured.jpg` into the paper's folder.
 
-The "See Also" links, the Research page, the homepage list of the 10 most recent publications, and search all update automatically.
-The homepage list shows only journal articles, books, and book chapters that are in print or forthcoming. To keep a reply,
-comment, or other short piece off it, add `home_exclude: true` to that paper's `index.md`.
+The "See Also" links, the Research page, and search all update automatically.
 
 ## Add a conference presentation
 
 Create `hugo-site/content/talk/<short-slug>/index.md` with `title`, `date`, `authors`,
 `publication_types: ["presentation"]`, and `event: "the 2027 annual meeting of the ..."`. Copy any existing talk as a template.
+It appears on the Research page, under the Presentations tab. There is no separate Presentations page.
 
 ## Update the Teaching page
 

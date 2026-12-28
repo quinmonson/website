@@ -6,7 +6,7 @@
     <a href="{{ "" | relURL }}">{{ i18n "home" }}</a> <span aria-hidden="true">/</span>
     <a href="{{ "publication/" | relURL }}">{{ i18n "writings" }}</a> <span aria-hidden="true">/</span>
     {{- if $isTalk }}
-    <a href="{{ "talk/" | relURL }}">{{ i18n "presentations" }}</a> <span aria-hidden="true">/</span>
+    <a href="{{ "publication/#presentations" | relURL }}">{{ i18n "presentations" }}</a> <span aria-hidden="true">/</span>
     {{- end }}
     <span aria-current="page">{{ $p.Title | truncate 60 }}</span>
   </nav>

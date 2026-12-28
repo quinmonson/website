@@ -40,7 +40,7 @@ edit the old one instead of leaving both.
    - Bio & C.V. page (`content/bio/index.md`): positions, education, honors, grants.
    - Research (`content/publication/`): new items, items that moved from forthcoming to published (see the 2026-12-23 rule on papers under review),
      changed citation details (volume, issue, pages, DOI).
-   - Presentations (`content/talk/`): new conference papers.
+   - Presentations (`content/talk/`, shown under the Presentations tab on Research): new conference papers.
    - Media (`content/media/index.md`): new op-eds, blog posts, and public talks.
 4. Write a short change list for Quin: what will be added, changed, or removed, and anything ambiguous.
    Removals and anything that overrides an earlier manual edit need Quin's explicit OK.
@@ -53,8 +53,7 @@ edit the old one instead of leaving both.
 
 ## Conventions (inferred from the site as built, Nov 2026)
 
-- Pages in the menu: Home, Bio & C.V., Research, Teaching, Media, Contact. The Presentations page (`/talk/`) stays online and is
-  linked from the Research page. No People, Software, or Data pages unless Quin asks for them.
+- Pages in the menu: Home, Bio & C.V., Research, Teaching, Media, Contact. There is no Presentations page (see 2026-12-28). No People, Software, or Data pages unless Quin asks for them.
 - One folder per paper in `content/publication/<short-slug>/index.md`; one per talk in `content/talk/<short-slug>/index.md`.
   Slugs are short, lowercase, and hyphenated. Copy an existing item as a template.
 - Research areas: `public-opinion`, `campaigns-elections`, `survey-methods`, `religion-politics`,
@@ -77,10 +76,6 @@ Add new standing rules here, newest last, with the date and a few words of conte
 - 2026-12-08: In BibTeX entries, `url` is the paper's "Publisher's Version" link when it has one; otherwise
   it is the paper's page on this site (`layouts/_partials/functions/bibtex.html`). Keep the link label exactly
   "Publisher's Version" on new papers so this works.
-- 2026-12-08: The homepage lists the 10 most recent publications (only journal articles, books, and book chapters
-  that are in print or forthcoming; no reports, working papers, or papers under review),
-  replacing the research area summary. Order: Forthcoming first, then by year, newest first (2026, 2025, ...).
-  Set in `hugo-site/layouts/landing/list.html`; the count can be changed with `params.home_recent.count`.
 - 2026-12-08: Dashes are fine for year ranges. Match the vita PDF: dash where it uses a dash, "to" where it uses "to".
 - 2026-12-08: Press coverage lives in `hugo-site/data/news.yaml` (one entry per story: title, url, outlet, date,
   optional date_display). The Media page's "In the News" section shows the newest 10; the full list, grouped by
@@ -90,8 +85,6 @@ Add new standing rules here, newest last, with the date and a few words of conte
   duplicates (Yahoo, AOL, KSL copies of Deseret News stories), academic citations, op-eds by others that
   quote him, and stories that only quote his co-authors. A weekly Google Alerts review proposes items; nothing is
   added without Quin's OK.
-- 2026-12-08: Replies, comments, and other short pieces that are not full articles stay off the homepage list
-  (e.g. "Reply to Mitterer"). Mark them with `home_exclude: true` in the paper's front matter; they stay on the Research page.
 - 2026-12-23: Never say on a page that a paper is under review or name the journal reviewing it (that includes revise and
   resubmit), and have no filter category for such papers. Review is supposed to be anonymous. The paper itself may stay on
   the Research page with `publication_types: ["working_paper"]`, `status: "Unpublished paper"`, no `publication:` line, and
@@ -113,3 +106,7 @@ Add new standing rules here, newest last, with the date and a few words of conte
 - 2026-12-24: No intro sentence or subtitle on the Teaching page; the headings and labels speak for themselves.
 - 2026-12-24: The bio on the Bio & C.V. page is in the first person and informal, with personal details Quin approved. The home page
   introduction stays short and in the third person. Quin approved both texts word for word, so a new vita must not rewrite them.
+- 2026-12-28: No separate Presentations page. Conference papers are listed only on the Research page, under its Presentations tab.
+  The old address (`/talk/`) forwards there, and each paper keeps its own detail page.
+- 2026-12-28: The homepage is only the photo, short introduction, and buttons. No list of recent publications (this replaced
+  the 2026-12-08 list of 10); visitors find everything on the Research page.
