@@ -1,7 +1,7 @@
 {{- $o := site.Params.owner -}}
 <footer class="site-footer" data-pagefind-ignore>
   <div class="footer-inner">
-    <p>&copy; {{ now.Year }} <a href="{{ "" | relURL }}">{{ $o.short_name }}</a>, <a href="https://www.byu.edu/">{{ $o.institution }}</a></p>
+    <p>&copy; {{ now.Year }} <a href="{{ "" | relURL }}">{{ $o.short_name }}</a>, <a href="{{ $o.institution_url }}">{{ $o.institution }}</a></p>
     <ul class="footer-links">
       <li><a href="mailto:{{ $o.email }}">{{ i18n "email" }}</a></li>
       <li><a href="{{ $o.scholar }}">{{ i18n "google_scholar" }}</a></li>

@@ -50,7 +50,7 @@ params:
     initials: "QM"
     title: "Professor of Political Science"
     institution: "Brigham Young University"
-    institution_url: "https://politicalscience.byu.edu/directory/quin-monson"
+    institution_url: "https://www.byu.edu/"
     email: "Quin.Monson@byu.edu"
     scholar: "https://scholar.google.com/citations?user=F66r3ZMAAAAJ&hl=en"
     cv: "files/monson-cv.pdf"
