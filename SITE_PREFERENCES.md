@@ -112,5 +112,6 @@ Add new standing rules here, newest last, with the date and a few words of conte
   the 2026-12-08 list of 10); visitors find everything on the Research page.
 - 2026-12-28: The footer is one slim dark line: copyright with Quin's name (links to the home page) and BYU (links to byu.edu), then Email,
   Google Scholar, and Download C.V. links. Quin found the taller footer too big, so do not repeat the page menu there.
-- 2026-12-28: "Brigham Young University" under Quin's name on the home page and in the footer links to byu.edu, not the faculty page
-  (`institution_url` in `hugo.yaml`). The department link on the Bio page goes to byu.edu too.
+- 2026-12-28: Never link to Quin's BYU faculty page (`politicalscience.byu.edu/directory/quin-monson`) anywhere on the site. "Brigham Young
+  University" on the home page and in the footer links to byu.edu. "Political Science" in the title on the home page and
+  "Department of Political Science" on the Bio page link to the department's main page, politicalscience.byu.edu.
