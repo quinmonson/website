@@ -7,7 +7,7 @@ title: "Contact"
 
 **Google Scholar:** [Profile](https://scholar.google.com/citations?user=F66r3ZMAAAAJ&hl=en)
 
-**Office and mailing address:**\
+**Mailing address:**\
 Department of Political Science\
 745 Spencer W. Kimball Tower\
 Brigham Young University\
