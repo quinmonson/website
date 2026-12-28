@@ -113,4 +113,4 @@ Add new standing rules here, newest last, with the date and a few words of conte
 - 2026-12-28: The footer is one slim dark line: copyright with Quin's name (links to the home page) and BYU (links to byu.edu), then Email,
   Google Scholar, and Download C.V. links. Quin found the taller footer too big, so do not repeat the page menu there.
 - 2026-12-28: "Brigham Young University" under Quin's name on the home page and in the footer links to byu.edu, not the faculty page
-  (`institution_url` in `hugo.yaml`). The department link on the Bio page still goes to the faculty page.
+  (`institution_url` in `hugo.yaml`). The department link on the Bio page goes to byu.edu too.
