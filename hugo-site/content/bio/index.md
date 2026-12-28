@@ -19,7 +19,7 @@ I met my wife, Kate, while we were both students at BYU. We met at church where 
 
 ## Current Positions
 
-- Professor, [Department of Political Science](https://politicalscience.byu.edu/directory/quin-monson), Brigham Young University (2022 to present)
+- Professor, [Department of Political Science](https://www.byu.edu/), Brigham Young University (2022 to present)
 - Associate Chair, BYU Department of Political Science (2026 to present; also 2024 to 2025 and 2014 to 2017)
 - Senior Scholar, [Center for the Study of Elections and Democracy](http://csed.byu.edu/) (2014 to present)
 - Religion Fellow, [Wheatley Institute](https://wheatley.byu.edu/wheatley-fellows) (2023 to present)
