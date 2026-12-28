@@ -110,3 +110,5 @@ Add new standing rules here, newest last, with the date and a few words of conte
   The old address (`/talk/`) forwards there, and each paper keeps its own detail page.
 - 2026-12-28: The homepage is only the photo, short introduction, and buttons. No list of recent publications (this replaced
   the 2026-12-08 list of 10); visitors find everything on the Research page.
+- 2026-12-28: The footer is one slim dark line: copyright with Quin's name (links to the home page) and BYU, then Email,
+  Google Scholar, and Download C.V. links. Quin found the taller footer too big, so do not repeat the page menu there.
