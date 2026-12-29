@@ -31,7 +31,7 @@ subtitle: "Press coverage, op-eds, blog posts, and public talks"
 - "Poll Workers Get High Marks." *Salt Lake Tribune*, July 2, 2006 (with Thad Hall and Kelly Patterson).
 - "Immigration and the Fate of Incumbents." *The Polling Report*, July 10, 2006 (with David B. Magleby and Kelly D. Patterson).
 - "Rocky Asks the Hard Questions, but Does He Have Any Answers?" *Salt Lake Tribune*, February 20, 2005 (with Kelly Patterson).
-- "Election Offers Lessons for Both Political Parties in Utah." *Salt Lake Tribune*, November 8, 2004.
+- "[Election Offers Lessons for Both Political Parties in Utah](https://archive.sltrib.com/article.php?itype=storyID&id=10644541CE90FE62)." *Salt Lake Tribune*, November 8, 2004.
 - "When Voters Say When: The Most Effective Get-Out-the-Vote Techniques." *Campaigns & Elections*, October/November 2004 (with David B. Magleby and Kelly D. Patterson).
 - "A New Politics for the New Century?" *KNOW* (Knowledge Networks), October 2004 (with Kelly D. Patterson and J. Michael Dennis).
 
