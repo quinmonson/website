@@ -55,12 +55,15 @@ subtitle: "Press coverage, op-eds, blog posts, and public talks"
 - "Mormons in American Politics." University of Miami, October 9, 2012.
 - "2012 Elections: What's in Store for the Nation and the States." Council of State Governments West, Park City, Utah, October 2, 2012.
 - "The Utah Colleges Exit Poll." Utah Historical Society Annual Meeting, Salt Lake City, September 21, 2012.
+- "[Quin Monson on Third Party Candidates](https://www.c-span.org/program/interview/quin-monson-on-third-party-candidates/285582)." Interview via Skype on *Road to the White House*, August 24, 2012. Video on C-SPAN.
 - "Attitudes and Social Norms About Mormons." Panel on "Causes of the Mormon Moment," LDS International Society 23rd Annual Conference, April 2, 2012.
 - "Campaign Polling 101: What Polling Can and Can't Do for You." Utah GOP Women's Leadership Seminar, December 9, 2011.
 - "Party Competition in Utah." Utah Realtors Association, 2010, and CSED Conference on the 2008 Election Cycle, November 2008.
+- "[Partisanship and the Future of Political Parties](https://www.c-span.org/program/public-affairs-event/partisanship-and-the-future-of-political-parties/214193)." Panel, State of the Parties Conference, Akron, Ohio, October 15, 2009. Video on C-SPAN.
 - "The State of Poll Worker Research." Pew Center on the States Poll Worker Performance Working Group, Spokane, Washington, July 9, 2009 (with Kelly Patterson).
 - "Elections in Utah: A Perspective with Data." Utah Governor's Commission on Election Reform, April 2009 (with Thad Hall).
 - "Poll Worker Recruitment and Training." Ohio Elections Conference, Ohio Secretary of State, Columbus, March 2009.
 - "Top Ten Trends in Utah Politics." Orem Public Library, Utah Professional Republican Women, and others, 2006 to 2007.
 - "The Voting Experience in the 2006 Election." Ohio Association of Election Officials, Summit County Board of Elections, and Utah Association of Counties, 2006 to 2007 (with Kelly Patterson and David Magleby).
+- "[Campaign Finance Reform and Advocacy Groups](https://www.c-span.org/program/public-affairs-event/campaign-finance-reform-and-advocacy-groups/139453)." Panel, Center for the Study of Elections and Democracy at the National Press Club, Washington, D.C., February 7, 2005. Video on C-SPAN.
 - "Assessing Party Strength in Utah." Utah Republican Party, Utah Democratic Party, Utah Association of Counties, and others, 2003 to 2006 (with Kelly Patterson).
